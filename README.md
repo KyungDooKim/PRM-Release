@@ -8,8 +8,10 @@ USB에서 쓰는 오프라인 이력 관리 프로그램입니다. Python을 설
 
 ## 설치 파일 받기
 
-1. [최신 배포(Releases)](https://github.com/KyungDooKim/PRM-Release/releases/latest) 페이지를 엽니다.
-2. **PRM_Setup.exe** 를 내려받습니다.
+[최신 배포(Releases)](https://github.com/KyungDooKim/PRM-Release/releases/latest)에서 아래 파일을 바로 받을 수 있습니다.
+
+- [PRM_Setup.exe](https://github.com/KyungDooKim/PRM-Release/releases/latest/download/PRM_Setup.exe) — USB 설치 프로그램
+- [PRM 사용자 매뉴얼 v0.2](https://github.com/KyungDooKim/PRM-Release/releases/latest/download/PRM_User_Manual_v0.2.docx) — 사용 설명서
 
 ## USB에 설치하는 방법
 
@@ -32,10 +34,6 @@ USB에서 쓰는 오프라인 이력 관리 프로그램입니다. Python을 설
 ## 업데이트
 
 새 `PRM_Setup.exe`로 **이미 PRM이 있는 USB**를 선택합니다. 기록, USB ID, 방면명, 설정은 유지됩니다.
-
-## 사용자 매뉴얼
-
-프로그램 사용법은 [PRM 사용자 매뉴얼 v0.2](PRM_사용자매뉴얼_v0.2.docx)를 보세요.
 
 ## 주의사항
 
